@@ -24,10 +24,10 @@ const SubtitleTag = isPost ? 'div' : 'h2'
 >
   <TitleTag
     class:list={[
-      'font-bold font-title break-keep',
+      'font-medium font-title break-keep tracking-[0.12em]',
       isPost
-        ? `mb-2.8 mt-3 text-5.375 c-secondary lg:(mb-1.8 mt-0 text-9 c-primary)`
-        : `mb-1.8 w-75% text-8 c-primary lg:(w-full text-9)`,
+        ? `mb-2.8 mt-3 text-5.375 c-secondary lg:(mb-1.8 mt-0 text-8 c-primary)`
+        : `mb-1.8 w-75% text-7 c-primary lg:(w-full text-8)`,
     ]}
   >
     <!-- Fix text cropping issues during view transition on iOS by adding a div tag -->

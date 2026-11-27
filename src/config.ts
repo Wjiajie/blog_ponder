@@ -4,11 +4,11 @@ export const themeConfig: ThemeConfig = {
   // SITE INFORMATION >>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>> START
   site: {
     // site title
-    title: 'jiajie 个人博客',
+    title: 'jiajie',
     // site subtitle
-    subtitle: '图形学工程师，转型 AI 前向部署工程师中',
+    subtitle: '探索热爱所在',
     // site description
-    description: '一名图形学工程师转型 AI 前向部署工程师（FDE）的成长日志。',
+    description: 'jiajie 的个人博客，记录思考、生活与技术。',
     // use i18n title/subtitle/description from src/i18n/ui.ts instead of static ones above
     i18nTitle: false, // true | false
     // author name

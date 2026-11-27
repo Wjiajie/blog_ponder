@@ -1,4 +1,4 @@
-# jiajie个人博客
+# jiajie
 
 记录个人思考、生活日志和技术栈。线上地址：<https://www.jiajiewu.top>
 
