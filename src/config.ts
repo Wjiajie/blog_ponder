@@ -15,6 +15,7 @@ export const themeConfig: ThemeConfig = {
     author: 'jiajie',
     // site url
     url: 'https://www.jiajiewu.top',
+    adminUrl: 'https://blog-ponder-admin.jiajie-dev.workers.dev/',
     // base path
     // root directory for all pages and assets
     base: '/', // e.g., '/blog', '/docs'

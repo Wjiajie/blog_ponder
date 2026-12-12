@@ -3,6 +3,7 @@ import type { Language } from '@/i18n/config'
 import LanguageSwitcherIcon from '@/assets/icons/language-switcher.svg'
 // import SearchIcon from '@/assets/icons/search-icon.svg' // search disabled for now
 import ThemeToggleIcon from '@/assets/icons/theme-toggle.svg'
+import WriteIcon from '@/assets/icons/write.svg'
 import { moreLocales, themeConfig } from '@/config'
 import { getNextGlobalLangPath, getNextSupportedLangPath } from '@/i18n/path'
 import { ui } from '@/i18n/ui'
@@ -66,6 +67,18 @@ const nextUrl = supportedLangs.length > 0
       />
     </a>
   )}
+
+  <a
+    id="write-link"
+    href={themeConfig.site.adminUrl}
+    target="_blank"
+    rel="noopener noreferrer nofollow"
+    title={currentUI.write}
+    aria-label={currentUI.write}
+    class="size-11 m--3.5 p-3.5 c-secondary transition-colors hover:c-accent active:scale-90"
+  >
+    <WriteIcon aria-hidden="true" />
+  </a>
 
   <!-- Theme Toggle -->
   <button

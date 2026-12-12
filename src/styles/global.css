@@ -96,6 +96,7 @@ html.dark .highlight-hover:hover {
 }
 .highlight-hover:focus-visible,
 #language-switcher:focus-visible,
+#write-link:focus-visible,
 #theme-toggle-button:focus-visible,
 #site-title-link:focus-visible {
   outline: 1px solid oklch(var(--un-preset-theme-colors-accent) / 0.8);
@@ -220,6 +221,7 @@ html.reduce-motion .zoom-img {
   #back-button,
   #toc-container,
   #theme-toggle-button,
+  #write-link,
   #language-switcher,
   .code-copy-button,
   footer,

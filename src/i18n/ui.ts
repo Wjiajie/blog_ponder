@@ -7,6 +7,7 @@ interface Translation {
   posts: string
   tags: string
   about: string
+  write?: string
   toc: string
   search: string
   searchPlaceholder: string
@@ -159,6 +160,7 @@ export const ui: Record<Language, Translation> = {
     posts: '文章',
     tags: '标签',
     about: '关于',
+    write: '写文章（在新标签页打开管理后台）',
     toc: '目录',
     search: '搜索',
     searchPlaceholder: '搜索文章…',

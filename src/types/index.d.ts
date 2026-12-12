@@ -15,6 +15,7 @@ export interface ThemeConfig {
     i18nTitle: boolean
     author: string
     url: string
+    adminUrl: string
     base: string
     favicon: string
   }

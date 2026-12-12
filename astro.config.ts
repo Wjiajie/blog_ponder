@@ -40,6 +40,9 @@ export default defineConfig({
   site,
   base,
   trailingSlash: 'always', // Not recommended to change
+  redirects: {
+    '/admin': themeConfig.site.adminUrl,
+  },
   prefetch: {
     prefetchAll: true,
     defaultStrategy: 'viewport', // hover, tap, viewport, load
