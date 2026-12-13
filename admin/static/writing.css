@@ -1,0 +1,165 @@
+/* Only the article editor uses the blog's warm paper and vermilion palette. */
+[data-entry-draft-root] {
+  --paper: #fffefb;
+  --wash: #f6f4ef;
+  --rule: #e3ded5;
+  --ink: #292923;
+  --muted: #716c62;
+  --accent: #a33927;
+  --sui-primary-background-color: var(--paper);
+  --sui-secondary-background-color: var(--wash);
+  --sui-tertiary-background-color: var(--wash);
+  --sui-textbox-background-color: var(--paper);
+  --sui-control-border-color: var(--rule);
+  --sui-primary-accent-color: #a33927;
+  --sui-primary-accent-color-dark: #872b1c;
+  --sui-primary-accent-color-light: #b34330;
+  --sui-focus-ring-color: var(--accent);
+  --prose: 'PingFang SC', 'Microsoft YaHei', system-ui, sans-serif;
+  --heading: 'Songti SC', 'STSong', 'Noto Serif CJK SC', 'SimSun', serif;
+}
+
+html[data-theme="dark"] [data-entry-draft-root] {
+  --paper: #222321;
+  --wash: #2b2c29;
+  --rule: #454640;
+  --ink: #eceae3;
+  --muted: #b5b1a8;
+  --accent: #f09c84;
+}
+
+[data-entry-draft-root] .writing-count {
+  color: var(--muted);
+  font-size: 13px;
+  font-variant-numeric: tabular-nums;
+  margin-inline: 6px;
+  white-space: nowrap;
+}
+
+[data-entry-draft-root] .writing-jump {
+  border: 0;
+  background: transparent;
+  color: var(--accent);
+  padding: 0 10px;
+  min-height: 40px;
+  font: 500 14px var(--prose);
+  white-space: nowrap;
+  cursor: pointer;
+}
+
+[data-entry-draft-root] .writing-jump:hover {
+  text-decoration: underline;
+  text-underline-offset: 4px;
+}
+
+[data-entry-draft-root] .writing-jump:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: -2px;
+}
+
+[data-entry-draft-root] [data-mode="edit"] .content {
+  background: var(--paper);
+  scroll-padding-bottom: 15svh;
+}
+
+[data-mode="edit"] .content > section.field[data-key-path] {
+  max-width: 800px;
+  margin-inline: auto;
+  border-color: var(--rule);
+}
+
+[data-mode="edit"] .content > section.field:is([data-key-path="title"], [data-key-path="body"]) {
+  padding-block: 6px 12px;
+  row-gap: 4px;
+}
+
+[data-mode="edit"] .field[data-key-path="title"] input {
+  color: var(--ink);
+  font: 700 clamp(22px, 2vw, 28px)/1.4 var(--heading);
+  padding-inline: 12px;
+  height: 52px;
+}
+
+/* Keep the transparent textarea and its highlighted mirror pixel-aligned. */
+.field[data-key-path="body"] .text-editor :is(.text-area > textarea, .text-area > .clone, .lexical-root) {
+  min-height: max(280px, calc(100svh - 355px));
+  font: 17px/1.85 var(--prose);
+  padding: 22px clamp(16px, 2vw, 32px);
+  caret-color: var(--accent);
+  tab-size: 2;
+}
+
+.field[data-key-path="body"] .text-editor :is(.clone, .lexical-root) {
+  color: var(--ink);
+}
+
+.field[data-key-path="body"] .text-editor textarea::placeholder,
+.field[data-key-path="title"] input::placeholder {
+  color: var(--muted);
+  opacity: 0.7;
+}
+
+/* The reading pane shows the article, without form labels or publishing fields. */
+[data-mode="preview"] .entry-preview {
+  max-width: 740px;
+  margin-inline: auto;
+  padding: 22px clamp(18px, 3vw, 40px) 20svh;
+  color: var(--ink);
+  background: var(--paper);
+  font: 17px/1.9 var(--prose);
+  overflow-wrap: anywhere;
+}
+
+.entry-preview > [data-lazy-key-path]:not([data-lazy-key-path="body"], [data-lazy-key-path="title"]),
+.entry-preview section[data-key-path] > h4:first-child {
+  display: none;
+}
+
+.entry-preview section:is([data-key-path="body"], [data-key-path="title"]) {
+  border: none;
+  padding: 0;
+}
+
+.entry-preview [data-key-path="title"] p.title {
+  font: 700 clamp(26px, 2.4vw, 34px)/1.5 var(--heading);
+  margin: 0 0 0.5em;
+}
+
+.entry-preview [data-key-path="body"] [data-rich-text-preview] {
+  font: 17px/1.9 var(--prose);
+}
+
+.entry-preview [data-rich-text-preview] :is(h1, h2, h3) {
+  font: 700 1.25em/1.5 var(--heading);
+  margin: 1.5em 0 0.6em;
+}
+
+.entry-preview [data-rich-text-preview] > :first-child {
+  margin-block-start: 0.5em;
+}
+
+.entry-preview [data-key-path="body"] :is(p, li, blockquote) {
+  font: inherit;
+  line-height: 1.9;
+}
+
+.entry-preview [data-key-path="body"] blockquote {
+  color: var(--muted);
+  border-inline-start: 3px solid var(--accent);
+  padding-inline-start: 1em;
+}
+
+@media (max-width: 700px) {
+  /* The edge-to-edge mobile toolbar uses a negative bottom margin. */
+  [data-mode="edit"] .field[data-key-path="body"] > .footer {
+    margin-top: 22px;
+  }
+
+  [data-mode="edit"] .field :is(input, textarea) {
+    font-size: 16px;
+  }
+
+  .field[data-key-path="body"] .text-editor :is(.text-area > textarea, .text-area > .clone, .lexical-root) {
+    padding: 16px;
+  }
+}

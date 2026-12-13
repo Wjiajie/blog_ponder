@@ -1,0 +1,11 @@
+.dev.vars*
+.wrangler/
+.env*
+*.local.json
+node_modules/
+dist/
+*.log
+*.pem
+*.key
+*.p12
+*.xml

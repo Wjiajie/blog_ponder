@@ -1,0 +1,5 @@
+onlyBuiltDependencies:
+  - esbuild
+  - workerd
+patchedDependencies:
+  '@sveltia/cms-additions@1.3.3': patches/@sveltia__cms-additions@1.3.3.patch

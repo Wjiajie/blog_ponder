@@ -7,6 +7,8 @@ Ponder 是一个基于 Docusaurus v3 构建的现代化个人博客系统，专�
 
 ## ✨ 特性
 
+独立工具见 [手机写作和文章管理后台](admin/README.md)。它使用 Cloudflare Workers 和 GitHub App，默认适配 Astro Markdown 文章。当前分支的 Docusaurus 站点使用其他目录和文章字段，接入前请按文档调整。
+
 ### 核心功能
 - 📝 支持 Markdown 和 MDX 写作
 - 🧮 内置 KaTeX 数学公式支持
