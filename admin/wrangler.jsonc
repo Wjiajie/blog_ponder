@@ -1,0 +1,16 @@
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "markdown-blog-admin",
+  "main": "worker.mjs",
+  "tsconfig": "./tsconfig.json",
+  "compatibility_date": "2026-10-01",
+  "compatibility_flags": ["nodejs_compat"],
+  "minify": true,
+  "preview_urls": false,
+  "secrets": { "required": ["ADMIN_SECRET"] },
+  "assets": { "directory": "./dist" },
+  "durable_objects": {
+    "bindings": [{ "name": "DURABLE_OBJECT", "class_name": "AdditionsDurableObject" }]
+  },
+  "migrations": [{ "tag": "v1", "new_sqlite_classes": ["AdditionsDurableObject"] }]
+}

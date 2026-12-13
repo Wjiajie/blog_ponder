@@ -13,6 +13,8 @@ pnpm dev
 
 ## 写文章
 
+手机写作可使用独立的 [文章管理后台](admin/README.md)。首次部署请填写自己的仓库、文章分支和站点地址，配置登录后再将 `src/config.ts` 的 `adminUrl` 改为自己的 Worker 地址。
+
 ```bash
 pnpm new-post my-post
 ```

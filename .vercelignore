@@ -4,6 +4,8 @@
 # Astro
 dist/
 .astro/
+admin/
+tmp/
 
 # Dependencies
 node_modules/
