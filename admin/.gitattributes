@@ -1,2 +1,0 @@
-# Unified diffs use a single space for blank context lines. Keep pnpm patch hashes stable.
-patches/*.patch text eol=lf whitespace=-blank-at-eol
