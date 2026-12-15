@@ -9,10 +9,13 @@ lang: zh
 ## 我的信条
 
 * 假设-规划-行动-反思。
-* 永远走正道，正道人最少。
 * 不要衡量浸没成本，衡量机会成本。
 * 善意假设。
 * 把一件事做到一百分，好过把一百件事做到八十分。
+
+## 信息源
+- [turingpost](https://www.turingpost.com/)
+- [paulgraham](https://www.paulgraham.com/articles.html)
 
 ## 联系方式
 
