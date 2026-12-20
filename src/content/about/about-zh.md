@@ -13,7 +13,16 @@ lang: zh
 * 善意假设。
 * 把一件事做到一百分，好过把一百件事做到八十分。
 
+## 我的应用
+
+- [人生董事会](https://life-committee.pages.dev/)：一个思想星图与 7 席圆桌推演应用，精选跨时代与 AI 时代的高半衰期长文与思想家档案，按人生与工作困境分类，并支持通过圆桌 Prompt 或 Agent Skill 接入 AI 助手辅助独立推演。
+
+## 喜欢的网站
+
+- [Andy Matuschak's working notes](https://notes.andymatuschak.org/)：Andy Matuschak 公开的常青笔记（Evergreen Notes）。没有传统目录，通过横向多栏堆叠与双向链接沿着思绪探索，聚焦思维工具、学习方法与知识积累。
+
 ## 信息源
+
 - [turingpost](https://www.turingpost.com/)
 - [paulgraham](https://www.paulgraham.com/articles.html)
 
