@@ -36,6 +36,6 @@ lang: zh
 
 ## 关于本站
 
-本站使用 [Astro](https://astro.build/) 与 [落纸之间（Interleaf）](https://github.com/DRAG0NM/astro-theme-interleaf) 主题构建，部署在 [Vercel](https://vercel.com/)。设计风格追求简洁、禅意，希望为读者提供舒适的阅读体验。
+本站使用 [Astro](https://astro.build/) 与 [落纸之间（Interleaf）](https://github.com/DRAG0NM/astro-theme-interleaf) 主题构建，部署在 [Cloudflare Pages](https://pages.cloudflare.com/)。设计风格追求简洁、禅意，希望为读者提供舒适的阅读体验。
 
 博客内容采用 [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) 许可协议，欢迎转载分享，但请注明出处。

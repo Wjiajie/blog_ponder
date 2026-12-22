@@ -1,0 +1,11 @@
+# Static redirects
+/blog / 301
+/blog/ / 301
+/admin https://blog-ponder-admin.jiajie-dev.workers.dev/ 302
+/admin/ https://blog-ponder-admin.jiajie-dev.workers.dev/ 302
+
+# Legacy Docusaurus routes
+/blog/:slug /posts/:slug/ 301
+/blog/:slug/ /posts/:slug/ 301
+/feeds/* / 301
+/projects/* / 301

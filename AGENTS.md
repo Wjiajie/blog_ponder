@@ -1,8 +1,8 @@
 # AGENTS.md — blog_ponder
 
 > **Project type**: Astro 6 + UnoCSS 静态博客，主题为 [落纸之间 Interleaf](https://github.com/DRAG0NM/astro-theme-interleaf)（基于 Retypeset）
-> **Production branch**: `fde-journey`（Vercel 项目 `blog-ponder`，域名 `www.jiajiewu.top`）
-> **Last updated**: 2026-11-12
+> **Production branch**: `fde-journey`（Cloudflare Pages 项目 `blog-ponder`，域名 `www.jiajiewu.top`）
+> **Last updated**: 2026-12-22
 
 ---
 
@@ -17,7 +17,7 @@ pnpm new-post <文件名>   # 在 src/content/posts/ 新建文章
 ```
 
 包管理器：**pnpm 10.33+**（`package.json` 的 `engines` 会拒绝更低版本；本机版本不够时用 `npx -y pnpm@10.33.0 <命令>`）。
-Node：22.12+。Vercel 的安装/构建命令写在 `vercel.json`，覆盖后台设置，不要删。
+Node：22.12+（根目录 `.node-version` 锁定 Node 22）。Cloudflare Pages 构建命令 `pnpm run build`，输出目录 `dist`，重定向与缓存头分别写在 `public/_redirects` 和 `public/_headers`。
 
 ---
 
@@ -25,7 +25,7 @@ Node：22.12+。Vercel 的安装/构建命令写在 `vercel.json`，覆盖后台
 
 只记录三类内容：**个人思考、生活日志、技术栈**。不要再加热点日报、项目集、路线图之类的栏目。
 
-设计方向沿用主题本身：和纸底色、分层墨色、克制的朱红、大量留白。改样式前先确认是否真的需要——主题的默认值就是想要的效果。
+设计方向沿用主题本身：和纸底色、分层墨色、克制的朱红、大量留白，中文字体使用自托管的思源宋体（`@fontsource-variable/noto-serif-sc`）。改样式前先确认是否真的需要——主题的默认值就是想要的效果。
 
 ---
 
@@ -38,6 +38,8 @@ src/content/about/about-zh.md  # 关于页
 src/i18n/ui.ts             # 导航等界面文案（只用 zh 一段）
 public/blog/<slug>/        # 文章图片，Markdown 里用 /blog/<slug>/xxx.png 引用
 public/icons/og-logo.png   # OG 图片里的 logo
+public/_redirects          # Cloudflare Pages 301/302 重定向规则
+public/_headers            # Cloudflare Pages 静态资源缓存头
 ```
 
 ### 文章 frontmatter
@@ -53,7 +55,7 @@ abbrlink: my-post      # 可选，决定 URL /posts/<abbrlink>/，只能用小�
 ---
 ```
 
-迁移来的旧文章都设置了 `abbrlink` = 原文件名，以保持 URL 稳定；`vercel.json` 把旧的 `/blog/<slug>/` 301 到 `/posts/<slug>/`。
+迁移来的旧文章都设置了 `abbrlink` = 原文件名，以保持 URL 稳定；`public/_redirects` 把旧的 `/blog/<slug>/` 301 到 `/posts/<slug>/`。
 
 ---
 
