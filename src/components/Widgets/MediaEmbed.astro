@@ -1,5 +1,4 @@
 ---
-import 'lite-youtube-embed/src/lite-yt-embed.css'
 ---
 
 <script>
@@ -40,6 +39,7 @@ async function setupYouTubeEmbeds() {
   }
 
   try {
+    await import('lite-youtube-embed/src/lite-yt-embed.css')
     // @ts-expect-error - No type definitions available for lite-youtube-embed
     await import('lite-youtube-embed')
   }

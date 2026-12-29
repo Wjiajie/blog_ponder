@@ -36,7 +36,8 @@ const isHome = isHomePage(Astro.url.pathname)
               isHome ? 'lg:font-medium lg:text-4.5' : '',
             ]}
             href={getPostPath(slug, lang)}
-            transition:name={`post-${slug}${lang ? `-${lang}` : ''}`}
+            data-vt-slug={slug}
+            data-vt-name={`post-${slug}${lang ? `-${lang}` : ''}`}
             data-disable-theme-toggle-transition
           >
             {post.data.title}
@@ -54,7 +55,8 @@ const isHome = isHomePage(Astro.url.pathname)
         {/* mobile post time */}
         <div
           class="py-0.8 text-3.5 font-time lg:hidden"
-          transition:name={`time-${slug}${lang ? `-${lang}` : ''}`}
+          data-vt-slug={slug}
+          data-vt-name={`time-${slug}${lang ? `-${lang}` : ''}`}
           data-disable-theme-toggle-transition
         >
           <PostDate

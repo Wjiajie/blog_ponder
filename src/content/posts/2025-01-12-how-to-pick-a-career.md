@@ -38,7 +38,7 @@ abbrlink: 2025-01-12-how-to-pick-a-career
 
 对于大多数人来说，童年就像一条河，我们就是河里的蝌蚪。
 
-![童年就像一条河](/blog/2025-01-12-how-to-pick-a-career/01-river-2.png)
+![童年就像一条河](/blog/2025-01-12-how-to-pick-a-career/01-river-2.webp)
 
 我们没有办法选择河流。我们醒来的那天，就处在这条父母、社会和大环境给我们选定的道路上了。我们被告知了河流的生存法则、正确的泳姿和我们的目标。
 
@@ -46,21 +46,21 @@ abbrlink: 2025-01-12-how-to-pick-a-career
 
 对绝大部分读者来说，这条河流通向了一个叫作大学的池塘。我们可能在选择去哪个池塘的时候有一定的选择空间，但是这些叫作大学的不同的池塘，其实没有那么不同
 
-![大学池塘](/blog/2025-01-12-how-to-pick-a-career/02-pond-1.png)
+![大学池塘](/blog/2025-01-12-how-to-pick-a-career/02-pond-1.webp)
 
 在池塘中，我们有了更多的活动空间和自由度。我们开始思考，开始望向池塘外——看着现实社会的样子，看着那个我们将度过余生的地方。
 
 这些通常会给我们带来复杂的情绪。
 
-![池塘中的情绪](/blog/2025-01-12-how-to-pick-a-career/03-Looking-at-shore-2.png)
+![池塘中的情绪](/blog/2025-01-12-how-to-pick-a-career/03-Looking-at-shore-2.webp)
 
 然后，在我们从河流中苏醒的22年后，我们被踢出大学这个池塘，然后被告知"去吧，去创造自己的生活。"
 
-![被踢出池塘](/blog/2025-01-12-how-to-pick-a-career/04-shore-1.jpg)
+![被踢出池塘](/blog/2025-01-12-how-to-pick-a-career/04-shore-1.webp)
 
 这种安排明显是有问题的。最明显的一点是，你是个没有什么技能，什么都不懂，没有很多其它东西的人。
 
-![被踢出池塘](/blog/2025-01-12-how-to-pick-a-career/05-shore-2.jpg)
+![被踢出池塘](/blog/2025-01-12-how-to-pick-a-career/05-shore-2.webp)
 
 而在你开始解决你的"废柴"问题之前，还有另一个更大的问题——预先设定好的路线结束了。
 
@@ -110,7 +110,7 @@ abbrlink: 2025-01-12-how-to-pick-a-career
 
 这么重要的事情，怎么可以用厨子思维呢？
 
-![时间](/blog/2025-01-12-how-to-pick-a-career/06-Pie-Chart.png)
+![时间](/blog/2025-01-12-how-to-pick-a-career/06-Pie-Chart.webp)
 
 **二、生活质量**
 
@@ -138,7 +138,7 @@ abbrlink: 2025-01-12-how-to-pick-a-career
 
 接下来谈谈你吧，虽然不清楚你的具体情况，但是我猜你应该是出于下图中的蓝色区域——也就是说你正走在职业路径上。
 
-![职业地图](/blog/2025-01-12-how-to-pick-a-career/07-Life-path.png)
+![职业地图](/blog/2025-01-12-how-to-pick-a-career/07-Life-path.webp)
 
 不管你是尚未开始，还是已经走了一段了，你的脑中肯定有一份"职业规划地图"。
 
@@ -146,17 +146,17 @@ abbrlink: 2025-01-12-how-to-pick-a-career
 
 **第一群人**，手中的地图上是一个大大的问号。
 
-![职业地图](/blog/2025-01-12-how-to-pick-a-career/08-map1.png)
+![职业地图](/blog/2025-01-12-how-to-pick-a-career/08-map1.webp)
 
 这些人为自己的职业路径犹豫不决。他们被告知要追逐自己的心之所想，但是他们对于什么事情都不是特别感兴趣。他们被告知去做自己擅长的，但是他们不知道自己最擅长什么。他们过去可能有清晰的想法，但是他们不再是过去的自己，他们不再确定自己是谁，不知道自己想去哪里。
 
 **第二群人**，他们的地图上有一个清晰的箭头。他们相信这个箭头的方向是对的，但是双腿却走向了另一个方向。他们活在一个最常见的人生困境之中——走在自己内心知道是错误的职业道路上。
 
-![职业地图](/blog/2025-01-12-how-to-pick-a-career/09-map2.png)
+![职业地图](/blog/2025-01-12-how-to-pick-a-career/09-map2.webp)
 
 **最幸运的第三群人**，他们知道想去什么方向，并且相信自己走在正确的道路上。
 
-![职业地图](/blog/2025-01-12-how-to-pick-a-career/10-map3.png)
+![职业地图](/blog/2025-01-12-how-to-pick-a-career/10-map3.webp)
 
 但即使是第三群人，也会时不时的停下来问自己，"这个箭头究竟是谁画的？真的是我自己吗？"
 
@@ -180,15 +180,15 @@ abbrlink: 2025-01-12-how-to-pick-a-career
 
 **第一步是画一个"想要"框**，这个框里应该装着所有你想要的职业。
 
-![想要框](/blog/2025-01-12-how-to-pick-a-career/11-Want-Box.png)
+![想要框](/blog/2025-01-12-how-to-pick-a-career/11-Want-Box.webp)
 
 **第二步是画一个"现实"框**。这里面应该装着所有可能的职业，或者你的潜力能够达到的职业。这取决于你在不同领域的潜能，以及在各个领域取得成功的普遍难度。
 
-![现实框](/blog/2025-01-12-how-to-pick-a-career/12-Reality-Box.png)
+![现实框](/blog/2025-01-12-how-to-pick-a-career/12-Reality-Box.webp)
 
 两个框重叠的地方，就是你的最优职业选择。这部分的职业，才是应该画在你的职业规划地图上的箭头，我们称这个**重叠部分为"选项池"**。
 
-![选项池](/blog/2025-01-12-how-to-pick-a-career/13-venn.png)
+![选项池](/blog/2025-01-12-how-to-pick-a-career/13-venn.webp)
 
 这个方法看起来很直接，但是要准确的填充这两个框还是很难的。为了让这个方法行之有效，我们需要让这两个框无限接近事实。要达成这样的效果，我们要狠狠的拷问自己的内心。
 
@@ -206,23 +206,23 @@ abbrlink: 2025-01-12-how-to-pick-a-career
 
 要好好的填满"想要"框，就要认真的思考自己想要从职业中获得什么，为了帮助大家做到这点，我们需要借用"欲望八爪鱼"的帮助
 
-![欲望八爪鱼](/blog/2025-01-12-how-to-pick-a-career/14-Octopus-1.png)
+![欲望八爪鱼](/blog/2025-01-12-how-to-pick-a-career/14-Octopus-1.webp)
 
 我们每个人都有自己的欲望八爪鱼。每个人的八爪鱼都长得不同，但是差别不会那么大。我敢打赌，大部分人的欲望和恐惧是相似的。
 
 首先要明确的是，欲望有很多大类，分别生活在八爪鱼的不同触手上。这些触手互相之间常常吵架。
 
-![欲望八爪鱼](/blog/2025-01-12-how-to-pick-a-career/15-Octopus-2a.png)
+![欲望八爪鱼](/blog/2025-01-12-how-to-pick-a-career/15-Octopus-2a.webp)
 
-![欲望八爪鱼](/blog/2025-01-12-how-to-pick-a-career/16-Octopus-2B.png)
+![欲望八爪鱼](/blog/2025-01-12-how-to-pick-a-career/16-Octopus-2B.webp)
 
 还没完呢。每一只触手，都是由不同的欲望组成的，这些欲望和恐惧，彼此之间常常充满巨大的矛盾。
 
-![欲望八爪鱼](/blog/2025-01-12-how-to-pick-a-career/17-Octopus-3-segmented-1.png)
+![欲望八爪鱼](/blog/2025-01-12-how-to-pick-a-career/17-Octopus-3-segmented-1.webp)
 
 我们一根根触手来看吧
 
-![欲望八爪鱼](/blog/2025-01-12-how-to-pick-a-career/18-personal-tentacle.png)
+![欲望八爪鱼](/blog/2025-01-12-how-to-pick-a-career/18-personal-tentacle.webp)
 
 **1、个人欲望触手**
 
@@ -242,7 +242,7 @@ abbrlink: 2025-01-12-how-to-pick-a-career
 
 这种忽略，往往在尘埃落定后会给人留下重大的遗憾。未被满足的个人欲望，常常是那些非常成功却不快乐的人，真正不快乐的原因——他们获得了成功，却不是在自己想要的领域。
 
-![欲望八爪鱼](/blog/2025-01-12-how-to-pick-a-career/19-social-tentacle.png)
+![欲望八爪鱼](/blog/2025-01-12-how-to-pick-a-career/19-social-tentacle.webp)
 
 **2、社交欲望触手**
 
@@ -260,7 +260,7 @@ abbrlink: 2025-01-12-how-to-pick-a-career
 
 然而，这只小狗的主人并不是你，而是那个在心理力量上对你有掌控的人，你可能竭尽自己的整个职业生涯，只为用成就去取悦这个人（比如一个要求很高的家长）。
 
-![欲望八爪鱼](/blog/2025-01-12-how-to-pick-a-career/20-lifestyle-tentacle.png)
+![欲望八爪鱼](/blog/2025-01-12-how-to-pick-a-career/20-lifestyle-tentacle.webp)
 
 **3、生活方式触手**
 
@@ -272,7 +272,7 @@ abbrlink: 2025-01-12-how-to-pick-a-career
 
 未来稳定可期的欲望被满足，意味着触手上另一部分的想要长期自由生活的欲望要被掐灭。想要没有压力的度过一生的欲望，和想要像王石一样攀登珠峰的欲望，其实没有办法和谐的相处。
 
-![欲望八爪鱼](/blog/2025-01-12-how-to-pick-a-career/21-moral-tentacle-1.png)
+![欲望八爪鱼](/blog/2025-01-12-how-to-pick-a-career/21-moral-tentacle-1.webp)
 
 **4、道德欲望触手**
 
@@ -288,7 +288,7 @@ abbrlink: 2025-01-12-how-to-pick-a-career
 
 同样的，不为别人付出也会伤到数条触手。负罪感和悲伤会伤害到道德欲望触手，被他人认为自私和贪婪会伤害社交欲望触手，对自尊的减低会伤害个人欲望触手。
 
-![欲望八爪鱼](/blog/2025-01-12-how-to-pick-a-career/22-practical-tentacle.png)
+![欲望八爪鱼](/blog/2025-01-12-how-to-pick-a-career/22-practical-tentacle.webp)
 
 **5、实用主义触手**
 
@@ -314,7 +314,7 @@ abbrlink: 2025-01-12-how-to-pick-a-career
 
 每一根触手上还有各自独特的欲望，这些欲望即使在自己触手内部都会互相打架。更甚者，有时候在单个的欲望内部，你都会和自己起冲突，就好像你想要做自己想做的事情，却不知道自己想做什么。
 
-![欲望八爪鱼](/blog/2025-01-12-how-to-pick-a-career/23-Passion-argument.png)
+![欲望八爪鱼](/blog/2025-01-12-how-to-pick-a-career/23-Passion-argument.webp)
 
 或者，当你很想要被人尊重，但是却发现自己的职业选择在赢得某些人的尊重的同时，也会收获别人的反对，甚至是一些人的白眼。
 
@@ -422,27 +422,27 @@ abbrlink: 2025-01-12-how-to-pick-a-career
 
 当你掀开冒名者的面具，发现其实有些信念来自你的家长：
 
-![欲望八爪鱼](/blog/2025-01-12-how-to-pick-a-career/24-mask-1.png)
+![欲望八爪鱼](/blog/2025-01-12-how-to-pick-a-career/24-mask-1.webp)
 
-![欲望八爪鱼](/blog/2025-01-12-how-to-pick-a-career/25-mask-2.png)
+![欲望八爪鱼](/blog/2025-01-12-how-to-pick-a-career/25-mask-2.webp)
 
-![欲望八爪鱼](/blog/2025-01-12-how-to-pick-a-career/26-mask-3.png)
+![欲望八爪鱼](/blog/2025-01-12-how-to-pick-a-career/26-mask-3.webp)
 
-![欲望八爪鱼](/blog/2025-01-12-how-to-pick-a-career/27-mask-4.png)
+![欲望八爪鱼](/blog/2025-01-12-how-to-pick-a-career/27-mask-4.webp)
 
-![欲望八爪鱼](/blog/2025-01-12-how-to-pick-a-career/28-mask-5-1.png)
+![欲望八爪鱼](/blog/2025-01-12-how-to-pick-a-career/28-mask-5-1.webp)
 
 其它的一些冒名者的面具被扯下来后，你会发现它们来自于常规认知，或者是你所生活的社区念，或者是你所处的年龄段的文化，或者是你的亲密朋友圈。
 
-![欲望八爪鱼](/blog/2025-01-12-how-to-pick-a-career/29-mask-6.png)
+![欲望八爪鱼](/blog/2025-01-12-how-to-pick-a-career/29-mask-6.webp)
 
 有时候，你在这份追溯根源的问答中，会找到名著中的思想，你的偶像曾经说过的话，或者你的教授经常重复的强烈观点。
 
 你甚至会发现你的一些欲望，是小时候的那个你写下的。那个被深深刻在意识背面的童年梦想，是完全诚实面对自己时，才会承认的欲望。
 
-![欲望八爪鱼](/blog/2025-01-12-how-to-pick-a-career/30-mask-7.png)
+![欲望八爪鱼](/blog/2025-01-12-how-to-pick-a-career/30-mask-7.webp)
 
-![欲望八爪鱼](/blog/2025-01-12-how-to-pick-a-career/31-mask-8-1.png)
+![欲望八爪鱼](/blog/2025-01-12-how-to-pick-a-career/31-mask-8-1.webp)
 
 审讯室不会是非常让人心情舒畅的一个过程，但是这个时间是值得的。
 
@@ -470,7 +470,7 @@ abbrlink: 2025-01-12-how-to-pick-a-career
 
 赶完人之后，你的欲望八爪鱼可能瘦弱了很多，你可能会觉得都不认识自己了。我们会误以为这是一个错误的感觉，甚至是一种存在危机。但事实上，这样的感觉，意味着你走在了大多数人的前面。
 
-![欲望八爪鱼](/blog/2025-01-12-how-to-pick-a-career/32-roller-coaster-1-2.png)
+![欲望八爪鱼](/blog/2025-01-12-how-to-pick-a-career/32-roller-coaster-1-2.webp)
 
 从天真的过度自信，到睿智而现实的谦卑，所经历的落差并不舒适。
 
@@ -508,11 +508,11 @@ abbrlink: 2025-01-12-how-to-pick-a-career
 
 所以，让我们鼓起勇气，走进这个地下室的地下室的地下室，来看看我们能发现什么。
 
-![欲望八爪鱼](/blog/2025-01-12-how-to-pick-a-career/33-denial-prison-1-1.png)
+![欲望八爪鱼](/blog/2025-01-12-how-to-pick-a-career/33-denial-prison-1-1.webp)
 
 你可能会见到一些不那么让人愉快的怪兽。
 
-![欲望八爪鱼](/blog/2025-01-12-how-to-pick-a-career/34-denial-prison-2.png)
+![欲望八爪鱼](/blog/2025-01-12-how-to-pick-a-career/34-denial-prison-2.webp)
 
 先不要管这些怪物，我们先去找那些和事业相关的欲望。
 
@@ -548,7 +548,7 @@ abbrlink: 2025-01-12-how-to-pick-a-career
 
 创造一个好的顺序，你需要一个好的体系。你可以用自己喜欢的方式来做，我喜欢的则是一个书架体系：
 
-![欲望八爪鱼](/blog/2025-01-12-how-to-pick-a-career/35-yearning-hierarchy-2.png)
+![欲望八爪鱼](/blog/2025-01-12-how-to-pick-a-career/35-yearning-hierarchy-2.webp)
 
 这其实是为什么，那么多历史上的传奇人物会想事情一根筋，因为他们有一个很满的最特碗，而这使得他们常常愿意放弃人际关系、生活平衡和健康，最后成为传奇。
 
@@ -574,7 +574,7 @@ abbrlink: 2025-01-12-how-to-pick-a-career
 
 记住，欲望八爪鱼不是那个睿智的成年人，你自己才是。
 
-![欲望八爪鱼](/blog/2025-01-12-how-to-pick-a-career/36-octopus-no-bones-1.png)
+![欲望八爪鱼](/blog/2025-01-12-how-to-pick-a-career/36-octopus-no-bones-1.webp)
 
 最后，记得，你做出的不是一个永久的决定。恰恰相反，这是一个用铅笔画的草稿。这是一个你能够测试和修改的命题，测试的过程就是你实际按照欲望排名来生活时的感受。
 
@@ -652,17 +652,17 @@ abbrlink: 2025-01-12-how-to-pick-a-career
 
 我喜欢把这条"进步到可以成功"的路程看成一道行程问题。行程的开始，是你现在的状态（点A），终点是你自己对于成功的定义，我们用一个星星来标注。
 
-![行程问题](/blog/2025-01-12-how-to-pick-a-career/37-A-star-1-1.png)
+![行程问题](/blog/2025-01-12-how-to-pick-a-career/37-A-star-1-1.webp)
 
 这道行程问题的距离，取决于点A的位置（你现在所在的位置），以及星星的位置（你对于成功的定义）。
 
 所以，如果你是个计算机专业的毕业生，你的职业目标是成为一个中游水平的谷歌工程师，你的距离大概是这样：
 
-![行程问题](/blog/2025-01-12-how-to-pick-a-career/38-A-star-2-1.png)
+![行程问题](/blog/2025-01-12-how-to-pick-a-career/38-A-star-2-1.webp)
 
 如果你的目标是建立下一个谷歌，那这条路就要远好多好多了：
 
-![行程问题](/blog/2025-01-12-how-to-pick-a-career/39-A-star-3-1.png)
+![行程问题](/blog/2025-01-12-how-to-pick-a-career/39-A-star-3-1.webp)
 
 此刻，常规认知可能会从你脑子里冒出来告诉你，熟练的掌握一样技能不能保证成功，你可能摘到了自己那颗星星，但是仍然觉得自己不够成功。
 
@@ -708,7 +708,7 @@ b)你愿意用来追逐那颗星星的时间。
 
 职业是很复杂的游戏，每个人开场的时候几乎都是菜鸟，而"厨师"们是会通过一个闭环来持续提高的：
 
-![厨师闭环](/blog/2025-01-12-how-to-pick-a-career/40-Chef-Strategy-Loop-1.png)
+![厨师闭环](/blog/2025-01-12-how-to-pick-a-career/40-Chef-Strategy-Loop-1.webp)
 
 "厨子"们则是用蜗牛速度在提高，因为他们参考的菜谱是很少变化的。更重要的是，在这个职业游戏不断进化和变化的世界里，"厨师"们的策略可以实时的演变和赶上变化。
 
@@ -792,7 +792,7 @@ b)你愿意用来追逐那颗星星的时间。
 
 我们对于"想要"和"现实"的深度分析到此就结束了。经过这深度的思考过程，我们可以回到最初的维恩图了。
 
-![维恩图](/blog/2025-01-12-how-to-pick-a-career/41-venn-1.png)
+![维恩图](/blog/2025-01-12-how-to-pick-a-career/41-venn-1.webp)
 
 相信此时的你已经看到一些改变了，你现在有了一个新的"选项"池，里面装满了那些能够满足你最高优先级的欲望，又能够实现的职业选项。此时此刻，你面前有了这些选择，我们该抬头看看未来了。
 
@@ -806,7 +806,7 @@ b)你愿意用来追逐那颗星星的时间。
 
 如果不是，这即是个坏消息，又是个好消息。记住，**从一个错误的箭头，变成一个问号，本身就是重要的进步。**
 
-![行程问题](/blog/2025-01-12-how-to-pick-a-career/42-roller-coaster-2-2.png)
+![行程问题](/blog/2025-01-12-how-to-pick-a-career/42-roller-coaster-2-2.webp)
 
 事实上，一个新的问号代表着你完成了山崖上的信仰之跃。
 
@@ -820,7 +820,7 @@ b)你愿意用来追逐那颗星星的时间。
 
 我们原本以为职业就像是一根根40年长的管道。一旦你进入了其中一根管道，你的路径就固定了。你在那个职业工作40年，然后离开那条管道，开始退休生活。
 
-![职业](/blog/2025-01-12-how-to-pick-a-career/43-tunnels-2.png)
+![职业](/blog/2025-01-12-how-to-pick-a-career/43-tunnels-2.webp)
 
 事实上，职业可能从来不是40年长的管道，它们只是看起来那样罢了。退一万步讲，也就是那些传统职业，在过去，曾经像管道一样。
 
@@ -918,7 +918,7 @@ b)你愿意用来追逐那颗星星的时间。
 
 即使一切顺风顺水，你也会看会发现欲望八爪鱼总体来说从来就不是个快乐的生物。八爪鱼的核心部位，会感觉被忽视或者受到了攻击。随着时间的流逝，你会开始承受那些你考虑过，却没有真正去选择的职业路径的机会成本——你会把自己和平行宇宙中做了不同选择的自己做比较。你会脑补出那些你可以做出的改进，并且担心你错过了它们。
 
-![欲望八爪鱼](/blog/2025-01-12-how-to-pick-a-career/44-opportunity-cost-2.png)
+![欲望八爪鱼](/blog/2025-01-12-how-to-pick-a-career/44-opportunity-cost-2.webp)
 
 随着你变得更加睿智，你会学着用接受的态度来看待不开心的八爪鱼。你会任它发牢骚，并且学会忽略这些牢骚，因为这些牢骚是你计划之中的。
 
@@ -934,7 +934,7 @@ b)你愿意用来追逐那颗星星的时间。
 
 在这种时候，你要好好的考虑在下面的光谱上你站在什么位置：
 
-![跳点](/blog/2025-01-12-how-to-pick-a-career/45-inertia-spectrum.png)
+![跳点](/blog/2025-01-12-how-to-pick-a-career/45-inertia-spectrum.webp)
 
 光谱左边的是羞于起跳的人，他们穿着的是水泥鞋。他们的一个缺陷是会在错误的事情上耗太久的时间。右边的那些是乐于起跳的人，他们穿着的是飞行鞋。他们的缺陷是相反的，他们太容易半路退出了。
 
@@ -946,7 +946,7 @@ b)你愿意用来追逐那颗星星的时间。
 
 果你觉得事情真的变了，你可能要把视野拉的更宏观一点，想想红色圈子，也就是从根本上改变自己的使命。
 
-![跳点](/blog/2025-01-12-how-to-pick-a-career/46-venn-with-loops-small.png)
+![跳点](/blog/2025-01-12-how-to-pick-a-career/46-venn-with-loops-small.webp)
 
 如果职业就像连接很多的点，我们就应该把"睿智的跳点"放在待办事项的前列。最好的开始观察的地方就是你自己的过去。用事后诸葛亮的眼光和积累下来的智慧，学习一下你过去的决策吧，就好像运动员赛后看比赛录像一样。
 

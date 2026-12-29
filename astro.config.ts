@@ -45,7 +45,7 @@ export default defineConfig({
   },
   prefetch: {
     prefetchAll: true,
-    defaultStrategy: 'viewport', // hover, tap, viewport, load
+    defaultStrategy: 'hover', // hover, tap, viewport, load
   },
   ...imageConfig,
   i18n: {

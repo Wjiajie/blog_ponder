@@ -25,8 +25,9 @@ const socialLinks = links.map(({ name, url }) => {
     return {
       name,
       href,
-      target: '_blank',
-      rel: 'noopener noreferrer',
+      'target': '_blank',
+      'rel': 'noopener noreferrer',
+      'data-astro-prefetch': 'false',
     }
   }
 

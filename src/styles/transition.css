@@ -197,7 +197,7 @@ html[data-lang-arrived] :is(
  * a soft focus that sharpens, no long slide. */
 @keyframes ink-in {
   from {
-    opacity: 0;
+    opacity: 0.01;
     filter: blur(3px);
     transform: translateY(0.6rem);
   }
@@ -228,10 +228,10 @@ html:not(.reduce-motion) :is(
   #post-content > *,
   #toc-links-list > *,
   #toc-desktop-icon,
-  .post-list > li > :not(h3, [data-astro-transition-scope])
+  .post-list > li > :not(h3, [data-astro-transition-scope], [data-vt-name])
 ) {
   animation: ink-in var(--dur-ink) var(--ease-ink) both;
-  animation-delay: calc(var(--base-delay, 0.15s) + var(--i, 0) * var(--stagger));
+  animation-delay: calc(var(--base-delay, 0.02s) + var(--i, 0) * var(--stagger));
 }
 
 /* Stagger index, capped so long pages never wait on their tail. */
@@ -248,8 +248,8 @@ html:not(.reduce-motion) :is(
 :is(#post-content, #toc-links-list, .post-list) > :nth-child(n+12) { --i: 11; }
 
 /* Each year section on the home page starts a little after the previous one. */
-main > section:nth-of-type(2) .post-list > li { --base-delay: 0.25s; }
-main > section:nth-of-type(n+3) .post-list > li { --base-delay: 0.35s; }
+main > section:nth-of-type(2) .post-list > li { --base-delay: 0.08s; }
+main > section:nth-of-type(n+3) .post-list > li { --base-delay: 0.14s; }
 
 #toc-links-list > *,
 #toc-desktop-icon {
@@ -291,7 +291,7 @@ main > section:nth-of-type(n+3) .post-list > li { --base-delay: 0.35s; }
 
 @keyframes ink-in-mobile {
   from {
-    opacity: 0;
+    opacity: 0.01;
     transform: translateY(0.5rem);
   }
   to {

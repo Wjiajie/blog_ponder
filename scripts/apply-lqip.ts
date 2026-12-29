@@ -105,7 +105,7 @@ async function loadExistingLqipMap(): Promise<LqipMap> {
 async function scanAndAnalyzeImages(): Promise<{ fileMappings: FileMapping[], imageStats: ImageStats, existingMap: LqipMap }> {
   await fs.mkdir(assetsDir, { recursive: true })
 
-  const webpFiles = await glob('_astro/**/*.webp', {
+  const webpFiles = await glob(['_astro/**/*.webp', 'blog/**/*.webp'], {
     cwd: distDir,
     absolute: true,
   })

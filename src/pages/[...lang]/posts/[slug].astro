@@ -12,6 +12,7 @@ import { getLangFromLocale, getLangRouteParam } from '@/i18n/lang'
 import Layout from '@/layouts/Layout.astro'
 import { checkPostSlugDuplication } from '@/utils/content'
 import { getPostDescription } from '@/utils/description'
+import '@/styles/lqip.css'
 
 export async function getStaticPaths() {
   const posts: CollectionEntry<'posts'>[] = await getCollection('posts')
@@ -85,6 +86,7 @@ const { Content, headings, remarkPluginFrontmatter } = await render(post)
   postDescription={description}
   postSlug={post.id}
   supportedLangs={supportedLangs}
+  hasKatex={Boolean(remarkPluginFrontmatter.hasMath)}
 >
   <article class="heti" data-pagefind-body>
     <div class="relative">
