@@ -20,6 +20,7 @@ lang: zh
 ## 喜欢的网站
 
 - [Andy Matuschak's working notes](https://notes.andymatuschak.org/)：Andy Matuschak 公开的常青笔记（Evergreen Notes）。没有传统目录，通过横向多栏堆叠与双向链接沿着思绪探索，聚焦思维工具、学习方法与知识积累。
+- [汉仪字库](https://www.hanyi.com.cn/home)：成立于 1993 年的专业中文字库官网。首页即可直接编辑文字实时试字，涵盖古籍书法、篆书、现代黑体与各类主题字体合集，很适合用来逛汉字造型与排版美感。
 
 ## 信息源
 
