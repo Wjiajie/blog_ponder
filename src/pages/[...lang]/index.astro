@@ -26,9 +26,12 @@ const postsByYear = await getPostsByYear(currentLang)
   )}
 
   <!-- Regular Posts -->
-  {Array.from(postsByYear.entries(), ([_year, posts]) => (
+  {Array.from(postsByYear.entries(), ([year, posts]) => (
     <section class="mb-7.5">
-      <div class="uno-decorative-line" />
+      <h2 class="mb-4.5 flex select-none items-center gap-2.5 text-3 c-secondary/45 font-normal font-serif leading-none tracking-[0.12em] tabular-nums lg:mb-6">
+        <span class="h-0.25 w-10 bg-hairline lg:w-11" aria-hidden="true" />
+        <span>{year}</span>
+      </h2>
       <PostList posts={posts} lang={currentLang} />
     </section>
   ))}
