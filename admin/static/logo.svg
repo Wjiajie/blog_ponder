@@ -1,5 +1,48 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48">
-  <rect width="48" height="48" rx="11" fill="#a33732"/>
-  <path d="m11 36 2-9L30 10a5 5 0 0 1 7 7L20 34Z" fill="#faf7ef"/>
-  <path d="m28 12 7 7" stroke="#a33732" stroke-width="2"/>
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512" role="img" aria-label="jiajie" preserveAspectRatio="xMidYMid meet">
+  <title>jiajie</title>
+  <style>
+    :root {
+      --bg: #F6F5F2;
+      --ink: #171614;
+      --accent: #C53443;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #0C0B08;
+        --ink: #D8D7D5;
+        --accent: #BF5257;
+      }
+    }
+  </style>
+  <rect x="0" y="0" width="512" height="512" rx="112" fill="var(--bg)"/>
+  <circle cx="374" cy="144" r="34" fill="var(--accent)"/>
+  <g transform="rotate(6 224 274)">
+    <path
+      d="M 224 104
+         C 170 170 124 232 98 298
+         Q 160 286 224 288
+         C 228 226 228 164 224 104
+         Z"
+      fill="var(--ink)"
+    />
+    <path
+      d="M 256 154
+         C 292 196 322 238 342 288
+         Q 298 284 256 286
+         C 258 242 258 198 256 154
+         Z"
+      fill="var(--ink)"
+    />
+  </g>
+  <path
+    d="M 76 370
+       C 122 398 172 390 222 362
+       C 272 334 316 330 362 364
+       C 392 386 416 386 436 368"
+    fill="none"
+    stroke="var(--ink)"
+    stroke-width="28"
+    stroke-linecap="round"
+    stroke-linejoin="round"
+  />
 </svg>

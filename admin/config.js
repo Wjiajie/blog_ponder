@@ -1,8 +1,8 @@
 export const config = {
   load_config_file: false,
   output: { omit_empty_optional_fields: true },
-  app_title: '文章管理',
-  logo: { src: '/logo.svg' },
+  app_title: '落纸之间 · 文章管理',
+  logo: { src: '/logo.png' },
   site_url: __BLOG_URL__,
   backend: {
     name: 'github',
